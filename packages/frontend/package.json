@@ -25,7 +25,7 @@
         "@types/react-dom": "^18.2.18"
     },
     "dependencies": {
-        "@casl/ability": "^5.4.4",
+        "@casl/ability": "^6.8.0",
         "@casl/react": "^3.0.0",
         "@emotion/react": "^11.10.6",
         "@hello-pangea/dnd": "^16.5.0",
@@ -66,7 +66,7 @@
         "echarts-for-react": "^3.0.2",
         "fuse.js": "^6.5.3",
         "immer": "^10.1.1",
-        "jspdf": "^2.5.1",
+        "jspdf": "^4.2.1",
         "lodash": "^4.17.21",
         "monaco-editor": "^0.44.0",
         "monaco-sql-languages": "^0.12.2",
